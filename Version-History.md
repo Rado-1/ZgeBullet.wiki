@@ -1,4 +1,9 @@
-# v1.2 (2014-05-29) #
+## v1.3 (2014-06-04) ##
+
+Added:
+  * Extended ZGE API to support vectors for positions and rotations instead of particular X/Y/Z item.
+
+## v1.2 (2014-05-29) ##
 
 Added:
   * Support for raycast vehicle.
