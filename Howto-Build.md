@@ -1,4 +1,4 @@
-# ZgeBullet Library - How to Compile
+# ZgeBullet Library - How to Build
 
 Note: By _homedir_ is meant the directory where the ZgeBullet sources are extracted on your computer.
 
