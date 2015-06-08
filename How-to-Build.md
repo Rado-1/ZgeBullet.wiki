@@ -1,18 +1,18 @@
-# ZgeBullet Library - How to Build
+# How to Build ZgeBullet Library
 
 Note: By _homedir_ is meant the directory where the ZgeBullet sources are extracted on your computer.
 
-Before compiling the ZgeBullet, you must copy the Bullet Physics SDK to _homedir_, e.g., _homedir_\bullet-2.80-rev2531\.
+Before compiling the ZgeBullet, you must copy the Bullet Physics SDK to _homedir_, e.g., _homedir_\\bullet3-2.83.5.
 
 ## Compilation of ZgeBullet to Windows DLL
 
 The ZgeBullet DLL is compiled with Microsoft Visual C++ 2010 (MSVC).
 
-1. Compile the Bullet library. In the Bullet SDK directory use either one of the MSVC solutions located in the msvc\ directory or use Make. I used msvc\vs2010\BulletSolution.sln. The resulting .lib files are placed in the lib\ folder of the Bullet's directory.
+1. Compile the Bullet library. In the Bullet SDK directory use either one of the MSVC solutions located in the msvc\\ directory or use Make. I used msvc\\vs2010\\BulletSolution.sln. The resulting .lib files are placed in the lib\\ folder of the Bullet's directory.
 
-2. Open _homedir_\vs2010\ZgeBullet.sln or ZgeBullet.vcxproj in MSVC.
+2. Open _homedir_\\vs2010\\ZgeBullet.sln or ZgeBullet.vcxproj in MSVC.
 
-3. Build the solution/project with the 'Release' configuration that results in generation of the _homedir_\lib\ZgeBullet.dll file.
+3. Build the solution/project with the 'Release' configuration that results in generation of the _homedir_\\lib\\ZgeBullet.dll file.
 
 ## Compilation of ZgeBullet to Android Shared Library
 
@@ -20,6 +20,6 @@ The ZgeBullet shared library (.so) is compiled with Android NDK which must be in
 
 1. Open the Cygwin terminal (on Windows) and move to the _homedir_/android/ folder.
 
-2. Run the ndk-build command of the Android NDK. The result is placed to the _homedir_/android/libs/<architecture>/libZgeBullet.so file(s).
+2. Run the ndk-build command of the Android NDK. The result is placed to the _homedir_/android/libs/\<architecture\>/libZgeBullet.so file(s).
 
 By default, the Library is compiled for the ARM architecture (ARMv5TE). To change it or add other target architectures, modify Android.mk and/or Application.mk files. See the Android NDK documentation for details.

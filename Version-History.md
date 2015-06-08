@@ -1,7 +1,29 @@
+# Version History
+
+## v2.0 (2015-06-08) ##
+
+Added:
+  * Ghost object and collision detection.
+  * Kinematic character controller.
+  * Fixed constraint.
+  * Gear constraint.
+  * Spring six degrees-of-freedom constraint.
+  * Motor to cone twist.
+  * Project for Visual Studio 2013.
+  * External ZGE library documentation in Doxygen.
+
+Changed:
+  * Built on bullet3-2.83.5.
+  * Usage of vectors in API instead of previously used particular vector items.
+  * API uses xptr to Bullet objects (collision shapes, collision objects, constraints, etc.) instead of previously used integer identifiers.
+  * Reworked creation of triangle mesh collision shape - function zbtCreateTriangleMeshShape().
+  * Reworked collision detection.
+  * Changed return type of zbtRayTest().
+
 ## v1.3 (2014-06-04) ##
 
 Added:
-  * Extended ZGE API to support vectors for positions and rotations instead of particular X/Y/Z item.
+  * Extended ZGE API to support vec3 for positions and rotations instead of particular X/Y/Z scalars.
 
 ## v1.2 (2014-05-29) ##
 
