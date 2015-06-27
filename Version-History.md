@@ -9,11 +9,11 @@ Added:
   * Functions zbtSetPosition(), zbtSetRotation(), zbtSetPosRotXYZ(), and zbtSetPosRot().
   
 Changed:
-	* Functions zbtCreateWorld() and zbtDestroyWorld().
-	* Fixed rotations.
-	* Function zbtSetPosition() renamed to zbtSetPositionXYZ().
-	* Function zbtSetRotation() renamed to zbtSetPositionXYZ().
-	* Functions for creating and deleting physics-aware objects must run in the context of simulation world set by previous calling of zbtSetCurrentWorld() function.
+  * Functions zbtCreateWorld() and zbtDestroyWorld().
+  * Fixed rotations.
+  * Function zbtSetPosition() renamed to zbtSetPositionXYZ().
+  * Function zbtSetRotation() renamed to zbtSetPositionXYZ().
+  * Functions for creating and deleting physics-aware objects must run in the context of simulation world set by previous calling of zbtSetCurrentWorld() function.
 
 ## v2.0 (2015-06-08) ##
 
