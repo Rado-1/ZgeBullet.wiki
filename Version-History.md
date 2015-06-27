@@ -1,5 +1,20 @@
 # Version History
 
+## v2.1 (2015-06-27) ##
+
+Added:
+  * Support for multiple simultaneous world simulations.
+  * Function zbtSetCurrentWorld().
+  * Function zbtSetEnabled().
+  * Functions zbtSetPosition(), zbtSetRotation(), zbtSetPosRotXYZ(), and zbtSetPosRot().
+  
+Changed:
+	* Functions zbtCreateWorld() and zbtDestroyWorld().
+	* Fixed rotations.
+	* Function zbtSetPosition() renamed to zbtSetPositionXYZ().
+	* Function zbtSetRotation() renamed to zbtSetPositionXYZ().
+	* Functions for creating and deleting physics-aware objects must run in the context of simulation world set by previous calling of zbtSetCurrentWorld() function.
+
 ## v2.0 (2015-06-08) ##
 
 Added:
@@ -36,7 +51,3 @@ Changed:
   * ZGEBullet renamed to ZgeBullet.
   * Removed boolean and goniometric constants from ZGE external library.
   * Demos updated to the latest changes and ZGE language updates.
-
-<a href='Hidden comment: 
-Add older versions -> see ZGE forum, changes in distribution files, SVN logs, etc.
-'></a>

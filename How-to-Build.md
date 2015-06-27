@@ -6,13 +6,13 @@ Before compiling the ZgeBullet, you must copy the Bullet Physics SDK to _homedir
 
 ## Compilation of ZgeBullet to Windows DLL
 
-The ZgeBullet DLL is compiled with Microsoft Visual C++ 2010 (MSVC).
+The ZgeBullet DLL is compiled with Microsoft Visual Studio 2013 (MSVS).
 
-1. Compile the Bullet library. In the Bullet SDK directory use either one of the MSVC solutions located in the msvc\\ directory or use Make. I used msvc\\vs2010\\BulletSolution.sln. The resulting .lib files are placed in the lib\\ folder of the Bullet's directory.
+1. Compile the Bullet library with MSVS project file build3\\vs2010\\0_Bullet3Solution.sln. The resulting .lib files are placed in the lib folder of the Bullet's directory.
 
-2. Open _homedir_\\vs2010\\ZgeBullet.sln or ZgeBullet.vcxproj in MSVC.
+2. Open _homedir_\\vs2013\\ZgeBullet.sln in MSVS.
 
-3. Build the solution/project with the 'Release' configuration that results in generation of the _homedir_\\lib\\ZgeBullet.dll file.
+3. Build the solution with the 'Release' configuration that results in generation of the ZgeBullet.dll (for 32-bit Windows) or ZgeBullet_x64.dll (for 64-bit Windows) file respectively placed to _homedir_\\lib\\ directory.
 
 ## Compilation of ZgeBullet to Android Shared Library
 
@@ -22,4 +22,4 @@ The ZgeBullet shared library (.so) is compiled with Android NDK which must be in
 
 2. Run the ndk-build command of the Android NDK. The result is placed to the _homedir_/android/libs/\<architecture\>/libZgeBullet.so file(s).
 
-By default, the Library is compiled for the ARM architecture (ARMv5TE). To change it or add other target architectures, modify Android.mk and/or Application.mk files. See the Android NDK documentation for details.
+By default, the Library is compiled for the ARM architecture - ARMv5TE and ARMv7-A. To change it or add other target architectures, modify Android.mk and/or Application.mk files. See the Android NDK documentation for details.
