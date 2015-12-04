@@ -1,5 +1,20 @@
 # Version History
 
+## v2.3 (2015-12-05) ##
+
+Added:
+  * Function zbtGetRotationQuat().
+  * zbtSetRotationDirectionXYZ().
+  * zbtSetRotationDirection().
+
+Changed:
+  * Function zbtGetOrientation() renamed to zbtGetRotationDirection().
+  * Built on Bullet3-2.83.6.
+
+Fixed:
+  * Deleting of shapes belonging just to the deleted world in function zbtDestroyWorld().
+  * Fixing gimbal lock in all functions setting rotation as Euler angles.
+
 ## v2.2 (2015-10-02) ##
 
 Added:
@@ -12,7 +27,7 @@ Added:
   * Functions zbtGetModelMatrix() and zbtGetModelMatrixInv().
   * Project for Visual Studio 2015.
 
-  Changed:
+Changed:
   * Functions zbtGetAngularVelocity() and zbtEnableSliderAngularMotor()
     do not divide angular velocities by 2*PI.
 
