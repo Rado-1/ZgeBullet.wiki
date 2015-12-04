@@ -4,8 +4,9 @@
 
 Added:
   * Function zbtGetRotationQuat().
-  * zbtSetRotationDirectionXYZ().
-  * zbtSetRotationDirection().
+  * Function zbtSetRotationDirectionXYZ().
+  * Function zbtSetRotationDirection().
+  * Function zbtGetCollisionImpulse().
 
 Changed:
   * Function zbtGetOrientation() renamed to zbtGetRotationDirection().
