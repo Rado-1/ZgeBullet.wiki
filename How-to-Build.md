@@ -1,8 +1,8 @@
-# How to Build ZgeBullet Library
+# How to Build ZgeBullet Library # {#Howto}
 
 Note: By _homedir_ is meant the directory where the ZgeBullet sources are extracted on your computer.
 
-Before compiling the ZgeBullet, you must copy the Bullet Physics SDK to _homedir_, e.g., _homedir_\\bullet3-2.83.5.
+Before compiling the ZgeBullet, you must copy the Bullet Physics SDK to _homedir_, e.g., _homedir_\\bullet3-2.83.7.
 
 ## Compilation of ZgeBullet to Windows DLL
 

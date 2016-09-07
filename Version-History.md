@@ -1,6 +1,14 @@
-# Version History
+# Version History {#VersionHistory}
 
-## v2.3 (2015-12-05) ##
+## v2.4 (2016-09-07)
+
+Added:
+  * Function zbtRayTestFiltered().
+
+Changed:
+  * Built on Bullet3-2.83.7.
+
+## v2.3 (2015-12-05)
 
 Added:
   * Function zbtGetRotationQuat().
@@ -16,7 +24,7 @@ Fixed:
   * Deleting of shapes belonging just to the deleted world in function zbtDestroyWorld().
   * Fixing gimbal lock in all functions setting rotation as Euler angles.
 
-## v2.2 (2015-10-02) ##
+## v2.2 (2015-10-02)
 
 Added:
   * Function zbtSetRollingFriction().
@@ -32,7 +40,7 @@ Changed:
   * Functions zbtGetAngularVelocity() and zbtEnableSliderAngularMotor()
     do not divide angular velocities by 2*PI.
 
-## v2.1 (2015-06-27) ##
+## v2.1 (2015-06-27)
 
 Added:
   * Support for multiple simultaneous world simulations.
@@ -50,7 +58,7 @@ Changed:
     context of simulation world set by previous calling of zbtSetCurrentWorld()
     function.
 
-## v2.0 (2015-06-08) ##
+## v2.0 (2015-06-08)
 
 Added:
   * Ghost object and collision detection.
@@ -72,13 +80,13 @@ Changed:
   * Reworked collision detection.
   * Changed return type of zbtRayTest().
 
-## v1.3 (2014-06-04) ##
+## v1.3 (2014-06-04)
 
 Added:
   * Extended ZGE API to support vec3 for positions and rotations instead of
     particular X/Y/Z scalars.
 
-## v1.2 (2014-05-29) ##
+## v1.2 (2014-05-29)
 
 Added:
   * Support for raycast vehicle.
